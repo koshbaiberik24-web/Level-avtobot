@@ -1,0 +1,12 @@
+{
+  "geode": "4.0.0",
+  "gd": {
+    "win": "2.2074",
+    "android": "2.2074"
+  },
+  "id": "koshbaiberik24.level-avtobot",
+  "name": "Level Avtobot",
+  "version": "v1.0.0",
+  "developer": "koshbaiberik24",
+  "description": "Bot mod"
+}
